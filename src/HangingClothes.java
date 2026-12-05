@@ -27,6 +27,7 @@ public class HangingClothes {
                 break;
             }
         }
+
         System.out.println(count);
 
         sc.close();
