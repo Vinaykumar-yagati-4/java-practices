@@ -14,7 +14,6 @@ public class HangingClothes {
         }
 
         Arrays.sort(arr);
-
         long total = 1;
         int count = 0;
 
