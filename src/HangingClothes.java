@@ -13,7 +13,6 @@ public class HangingClothes {
         for(int i = 0; i < n; i++){
             arr[i] = sc.nextLong();
         }
-
         Arrays.sort(arr);
 
         long total = 1;
