@@ -14,6 +14,7 @@ public class CountDivisibleChains {
                 return 0;
             }
         }
+
         int[] dp = new int[n + 1];
         for(int v = 1; v <= n; v++){
             dp[v] = 1;
