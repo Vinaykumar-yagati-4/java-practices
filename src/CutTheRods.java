@@ -17,6 +17,7 @@ public class CutTheRods {
 
        return base + Math.min(k,extra);
    }
+
    public static void main(String[] args) {
        Scanner sc = new Scanner(System.in);
 
